@@ -5,7 +5,7 @@ permalink: https://nyengeterayi.github.io/AI-Learning/about/
 ---
 
 # AI
-AI is an important part in many people's lives, but it is important that we use it responsibly and efficiently. On this page you will learn the basic knowledge of how AI works. 
+AI is an important part in many people's lives, but it is important that we use it responsibly and efficiently. On this page you will learn the basic knowledge of how AI works.
 
 This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
 
