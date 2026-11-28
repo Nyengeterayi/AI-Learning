@@ -1,7 +1,7 @@
 ---
 layout: pages 
 title: "AI Learning"
-permalink: Nyengeterayi/AI-Learning/docs/main/page2.md
+permalink: https:Nyengeterayi/AI-Learning/docs/main/page2.md
 ---
 This is the AI Learning project for TSA
 
