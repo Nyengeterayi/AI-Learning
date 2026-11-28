@@ -1,5 +1,5 @@
 ---
 layout: page
 title: "How to Use AI"
-permalink: https://github.com/Nyengeterayi/AI-Learning.git
+permalink: https://nyengeterayi.github.io/AI-Learning/
 ---
