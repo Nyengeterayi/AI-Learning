@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "AI Overview"
-permalink: /https://nyengeterayi.github.io/AI-Learning/
+permalink: /https://nyengeterayi.github.io/AI-Learning/docs/main/page2.md
 ---
 
 # AI
