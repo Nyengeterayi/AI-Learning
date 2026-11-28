@@ -2,5 +2,5 @@
 This is the AI Learning project for TSA
 
 
-https://nyengeterayi.github.io/ 
+to get information about this other stuff, click here https://nyengeterayi.github.io/ 
  
