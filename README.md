@@ -1,2 +1,3 @@
-AI learning
-A page to learn your way around AI
+layout📄
+title: AI Learning
+permalink:https://github.com/Nyengeterayi/AI-Learning.git/about/Nyengeterayi
