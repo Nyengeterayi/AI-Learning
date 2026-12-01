@@ -1,4 +1,4 @@
-# Welcome to My AI Learning Site
+# My AI Learning Site
 
 ## AI Overview (What is it / How does it work)
 ### What is AI
