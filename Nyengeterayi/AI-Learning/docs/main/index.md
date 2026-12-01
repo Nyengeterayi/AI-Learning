@@ -33,7 +33,7 @@ Break it into multiple prompt chunks: start with a basic request and add to it i
 
 ## Here's a quick Quiz to test your knowledge on AI:
 
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdXbRme5kXhRKvEYPndgRbdSlGWtdvkeFvI_75G0IxGZeMUwQ/viewform?usp=header" width="100%" height="600" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdXbRme5kXhRKvEYPndgRbdSlGWtdvkeFvI_75G0IxGZeMUwQ/viewform?usp=header" width="100%" height="600" frameborder="0" marginheight="0" marginwidth="0"></iframe>
 
 ## Works Cited
 
