@@ -1,9 +1,3 @@
---- 
-layout: page
-title: "AI Overview"
-permalink: /https://github.com/Nyengeterayi/AI-Learning/blob/cad94237feb95af4b15a8a57aaccedf13ae7839b/Nyengeterayi/AI-Learning/docs/main/index.md
----
-
 # Welcome to My AI Learning Site
 
 ## AI Overview (What is it / How does it work)
@@ -47,19 +41,3 @@ Michigan Tech. “What is Artificial intelligence (AI)?” Michigan Technologica
 Public Cloud Group. “The 5 Types of AI Every Small Business Should Know.” Public Cloud Group, 16 October 2024, https://pcg.io/insights/5-types-of-ai-small-business-guide/. Accessed 30 November 2026.
 
 Stanford University. “What is Artificial Intelligence (AI)?” Stanford University Human-Centered Artificial Intelligence, https://hai.stanford.edu/ai-definitions/what-is-artificial-intelligence-ai. Accessed 30 November 2026.
-
-
-
-
-
-https://hai.stanford.edu/ai-definitions/what-is-artificial-intelligence-ai
-
-
-https://www.mtu.edu/data-science/undergraduate/ai/what-is/
-
-
-https://pcg.io/insights/5-types-of-ai-small-business-guide/
-
-
-https://www.huit.harvard.edu/ai-basics
-
